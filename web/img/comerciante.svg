@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" role="img" aria-label="Comerciante detrás del mostrador con una góndola de productos atrás">
+  <!-- círculo de fondo, como en el template -->
+  <circle cx="250" cy="200" r="190" fill="#f2f2f2"/>
+
+  <!-- góndola -->
+  <g fill="#3f3d56">
+    <rect x="108" y="52" width="10" height="230"/>
+    <rect x="382" y="52" width="10" height="230"/>
+    <rect x="108" y="52" width="284" height="6"/>
+    <rect x="108" y="116" width="284" height="6"/>
+    <rect x="108" y="180" width="284" height="6"/>
+    <rect x="108" y="244" width="284" height="6"/>
+  </g>
+  <!-- estante 1 -->
+  <rect x="126" y="80" width="26" height="36" rx="2" fill="#f1c111"/>
+  <rect x="156" y="90" width="22" height="26" rx="2" fill="#057a8d"/>
+  <rect x="182" y="78" width="12" height="38" rx="5" fill="#ff6584"/>
+  <rect x="197" y="78" width="12" height="38" rx="5" fill="#ff6584"/>
+  <rect x="290" y="86" width="28" height="30" rx="2" fill="#e6e6e6"/>
+  <rect x="322" y="80" width="24" height="36" rx="2" fill="#f1c111"/>
+  <rect x="350" y="92" width="26" height="24" rx="2" fill="#057a8d"/>
+  <!-- estante 2 -->
+  <rect x="126" y="150" width="20" height="30" rx="2" fill="#057a8d"/>
+  <rect x="150" y="150" width="20" height="30" rx="2" fill="#057a8d"/>
+  <rect x="174" y="142" width="14" height="38" rx="6" fill="#12a150"/>
+  <rect x="312" y="146" width="12" height="34" rx="5" fill="#ff6584"/>
+  <rect x="328" y="146" width="12" height="34" rx="5" fill="#ff6584"/>
+  <rect x="344" y="152" width="32" height="28" rx="2" fill="#f1c111"/>
+  <!-- estante 3 -->
+  <rect x="126" y="214" width="30" height="30" rx="2" fill="#e6e6e6"/>
+  <rect x="160" y="208" width="22" height="36" rx="2" fill="#f1c111"/>
+  <rect x="320" y="212" width="24" height="32" rx="2" fill="#057a8d"/>
+  <rect x="348" y="206" width="14" height="38" rx="6" fill="#12a150"/>
+  <rect x="364" y="214" width="14" height="30" rx="6" fill="#12a150"/>
+
+  <!-- comerciante -->
+  <rect x="242" y="156" width="16" height="16" fill="#ffb6a3"/>
+  <path d="M206 262 L209 200 Q212 176 238 172 L262 172 Q288 176 291 200 L294 262 Z" fill="#057a8d"/>
+  <path d="M232 186 L268 186 L274 262 L226 262 Z" fill="#f1c111"/>
+  <path d="M232 186 L238 172 M268 186 L262 172" stroke="#f1c111" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="250" cy="136" r="25" fill="#ffb6a3"/>
+  <path d="M224 136 A26 26 0 0 1 276 136 Q266 120 246 121 Q232 122 224 136 Z" fill="#2f2e41"/>
+  <path d="M212 204 Q196 232 214 258" fill="none" stroke="#057a8d" stroke-width="16" stroke-linecap="round"/>
+  <path d="M288 204 Q304 232 286 258" fill="none" stroke="#057a8d" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="220" cy="260" r="8" fill="#ffb6a3"/>
+  <circle cx="280" cy="260" r="8" fill="#ffb6a3"/>
+
+  <!-- caja registradora -->
+  <rect x="118" y="226" width="60" height="34" rx="4" fill="#2f2e41"/>
+  <rect x="140" y="214" width="6" height="12" fill="#2f2e41"/>
+  <rect x="126" y="200" width="34" height="18" rx="3" fill="#057a8d"/>
+  <rect x="126" y="234" width="44" height="4" rx="2" fill="#57556e"/>
+  <rect x="126" y="242" width="44" height="4" rx="2" fill="#57556e"/>
+
+  <!-- canasta con productos -->
+  <rect x="322" y="222" width="10" height="20" rx="4" fill="#ff6584"/>
+  <circle cx="346" cy="234" r="9" fill="#12a150"/>
+  <rect x="356" y="218" width="12" height="24" rx="2" fill="#057a8d"/>
+  <path d="M312 238 L384 238 L376 262 L320 262 Z" fill="#f1c111"/>
+  <path d="M326 246 L370 246" stroke="#d9a90c" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- mostrador -->
+  <rect x="88" y="258" width="324" height="12" rx="3" fill="#e6e6e6"/>
+  <rect x="100" y="270" width="300" height="112" fill="#3f3d56"/>
+  <rect x="100" y="270" width="300" height="10" fill="#2f2e41"/>
+  <rect x="214" y="304" width="72" height="42" rx="8" fill="#f1c111"/>
+  <circle cx="226" cy="325" r="5" fill="#3f3d56"/>
+  <text x="258" y="335" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="900" fill="#3f3d56" text-anchor="middle">$</text>
+
+  <!-- planta (como en el template) -->
+  <path d="M70 382 Q58 340 74 312 Q86 346 70 382 Z" fill="#f1c111"/>
+  <path d="M74 382 Q86 350 112 338 Q104 368 74 382 Z" fill="#e0ae0b"/>
+
+  <!-- piso -->
+  <ellipse cx="250" cy="384" rx="200" ry="10" fill="#2f2e41"/>
+</svg>
