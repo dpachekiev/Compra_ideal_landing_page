@@ -145,3 +145,10 @@ strong, b { color: inherit; }
   .compare-card { padding: 20px 16px; }
   .price-row.best .val { font-size: 16px; }
 }
+
+/* BENEFICIOS: detalle de cada tarjeta */
+.bpoints { list-style: none; padding: 16px 0 0; margin: 16px 0 0; border-top: 1px dashed #d5e6e9; }
+.bpoints li { position: relative; padding-left: 22px; font-size: 15px; line-height: 1.45; color: #4a5a5e; margin-bottom: 10px; }
+.bpoints li:last-child { margin-bottom: 0; }
+.bpoints li::before { content: "\f00c"; font-family: FontAwesome; position: absolute; left: 0; top: 1px; color: var(--save); font-size: 13px; }
+.bpoints b { color: var(--ink); }
