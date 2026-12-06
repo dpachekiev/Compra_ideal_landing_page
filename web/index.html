@@ -17,8 +17,7 @@
 <body>
 
   <!--
-    CTAs: el proyecto todavía no tiene registro, login ni contacto real de Compra Ideal.
-    Todos los CTAs llevan al cierre (#empezar); el botón final está PENDIENTE de destino (data-pendiente).
+    Todos los CTAs llevan al formulario de contacto del cierre (#contacto). Envío: js/contacto.js (FORM_ENDPOINT).
   -->
 
   <!-- MENÚ -->
@@ -32,7 +31,7 @@
         <ul class="navbar-nav ml-auto">
           <li class="nav-item"><a href="#como-ayuda" class="nav-link">Cómo funciona</a></li>
           <li class="nav-item"><a href="#beneficios" class="nav-link">Beneficios</a></li>
-          <li class="nav-item"><a href="#empezar" class="nav-link contact">¡Empezá ahora!</a></li>
+          <li class="nav-item"><a href="#contacto" class="nav-link contact">¡Empezá ahora!</a></li>
         </ul>
       </div>
     </div>
@@ -40,6 +39,11 @@
 
   <!-- 1. HERO -->
   <header class="ci-hero hero-bg" id="inicio">
+    <div class="px" aria-hidden="true">
+      <div class="px-layer rellax" data-rellax-speed="-6"><span class="blob b1"></span><span class="blob b2"></span></div>
+      <div class="px-layer rellax" data-rellax-speed="-3"><span class="ring r1"></span><span class="ring r2"></span><span class="dots d1"></span><span class="dots d2"></span></div>
+      <div class="px-layer rellax" data-rellax-speed="2"><span class="chip c1"><i class="fa fa-tag"></i></span><span class="chip c2"><i class="fa fa-percent"></i></span><span class="chip c3"><i class="fa fa-usd"></i></span><span class="chip c4"><i class="fa i i-cart"></i></span></div>
+    </div>
     <div class="container">
       <div class="row align-items-center">
         <div class="col-lg-7">
@@ -47,8 +51,8 @@
           <h1 data-aos="fade-up">¡Comprá mejor. <span>Ganá más!</span></h1>
           <p class="lead-short" data-aos="fade-up" data-aos-delay="100">Ahorrá dinero y tiempo en cada compra. Encontrá los mejores precios para tu negocio.</p>
           <div class="hero-actions" data-aos="fade-up" data-aos-delay="200">
-            <a href="#empezar" class="cta">¡Empezá ahora! <i class="fa fa-arrow-right"></i></a>
-            <a href="#beneficios" class="cta-ghost">Conocé Compra Ideal <i class="fa fa-angle-down"></i></a>
+            <a href="#contacto" class="cta">¡Empezá ahora! <i class="fa fa-arrow-right"></i></a>
+            <a href="#contacto" class="cta-ghost">Conocé Compra Ideal <i class="fa fa-angle-down"></i></a>
           </div>
         </div>
 
@@ -77,7 +81,7 @@
         <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200"><div class="bcard g"><div class="ico"><i class="fa fa-trophy"></i></div><h3>Competí mejor</h3><p>Conocé cómo se mueve la competencia.</p></div></div>
       </div>
       <div class="text-center mt-4">
-        <a href="#empezar" class="cta">Descubrí cuánto podés ahorrar <i class="fa fa-arrow-right"></i></a>
+        <a href="#contacto" class="cta">Descubrí cuánto podés ahorrar <i class="fa fa-arrow-right"></i></a>
       </div>
     </div>
   </section>
@@ -139,30 +143,100 @@
     </div>
   </section>
 
-  <!-- 4. CIERRE -->
+  <!-- 4. CIERRE + FORMULARIO DE CONTACTO (destino de todos los CTAs) -->
   <section class="ci-close section" id="empezar">
     <div class="container">
-      <h2 data-aos="fade-up">Comprá mejor.<br><span>Ganá más.</span></h2>
-      <p class="lead-short" data-aos="fade-up">Compra Ideal: encontrá mejores precios, comprá mejor y ganá más.</p>
-      <!-- PENDIENTE: definir destino real (registro / contacto / WhatsApp). Hoy no existe ninguno en el proyecto. -->
-      <a href="#empezar" class="cta" data-pendiente="destino-cta" data-aos="fade-up">¡Empezá ahora! <i class="fa fa-arrow-right"></i></a>
+      <div class="row align-items-center">
+        <div class="col-lg-5 mb-5 mb-lg-0 close-copy">
+          <h2 data-aos="fade-up">Comprá mejor.<br><span>Ganá más.</span></h2>
+          <p class="lead-short" data-aos="fade-up">Compra Ideal: encontrá mejores precios, comprá mejor y ganá más.</p>
+          <ul class="close-points" data-aos="fade-up">
+            <li><i class="fa fa-clock-o"></i> Lo completás en un minuto.</li>
+            <li><i class="fa fa-whatsapp"></i> Te contactamos por WhatsApp.</li>
+            <li><i class="fa fa-lock"></i> Tus datos solo se usan para esto.</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="form-card" id="contacto">
+            <form id="lead-form" novalidate>
+              <h3 class="form-title">¡Quiero conocer Compra Ideal!</h3>
+              <p class="form-sub">Dejanos tus datos y te contamos cómo puede ayudar a tu negocio.</p>
+
+              <div class="f-grid">
+                <div class="field">
+                  <label for="f-nombre">Nombre y apellido <span class="req" aria-hidden="true">*</span></label>
+                  <input id="f-nombre" name="nombre" type="text" required maxlength="80" autocomplete="name" aria-describedby="e-nombre">
+                  <small class="err" id="e-nombre"></small>
+                </div>
+                <div class="field">
+                  <label for="f-negocio">Nombre del negocio <span class="opt-tag">(opcional)</span></label>
+                  <input id="f-negocio" name="negocio" type="text" maxlength="80" autocomplete="organization">
+                </div>
+                <div class="field">
+                  <label for="f-whatsapp">WhatsApp <span class="req" aria-hidden="true">*</span></label>
+                  <input id="f-whatsapp" name="whatsapp" type="tel" required inputmode="tel" maxlength="25" autocomplete="tel" placeholder="Ej.: 261 555-1234" aria-describedby="e-whatsapp">
+                  <small class="err" id="e-whatsapp"></small>
+                </div>
+                <div class="field">
+                  <label for="f-email">Correo electrónico <span class="opt-tag">(opcional)</span></label>
+                  <input id="f-email" name="email" type="email" maxlength="120" autocomplete="email" inputmode="email" aria-describedby="e-email">
+                  <small class="err" id="e-email"></small>
+                </div>
+                <div class="field">
+                  <label for="f-tipo">Tipo de negocio <span class="req" aria-hidden="true">*</span></label>
+                  <select id="f-tipo" name="tipo" required aria-describedby="e-tipo"><option value="">Elegí una opción</option><option>Almacén</option><option>Kiosco</option><option>Despensa</option><option>Minimercado</option><option>Autoservicio</option><option>Supermercado</option><option>Mayorista</option><option>Revendedor</option><option>Emprendedor</option><option>Otro</option></select>
+                  <small class="err" id="e-tipo"></small>
+                </div>
+                <div class="field">
+                  <label for="f-localidad">Localidad <span class="req" aria-hidden="true">*</span></label>
+                  <input id="f-localidad" name="localidad" type="text" required maxlength="80" autocomplete="address-level2" placeholder="Ej.: Maipú, Mendoza" aria-describedby="e-localidad">
+                  <small class="err" id="e-localidad"></small>
+                </div>
+              </div>
+
+              <fieldset class="field">
+                <legend>¿Qué te interesa de Compra Ideal? <span class="opt-tag">(opcional)</span></legend>
+                <div class="opts"><label class="opt"><input type="checkbox" name="intereses" value="Encontrar mejores precios"><span>Encontrar mejores precios</span></label><label class="opt"><input type="checkbox" name="intereses" value="Ahorrar tiempo"><span>Ahorrar tiempo</span></label><label class="opt"><input type="checkbox" name="intereses" value="Descubrir oportunidades"><span>Descubrir oportunidades</span></label><label class="opt"><input type="checkbox" name="intereses" value="Mejorar la rentabilidad"><span>Mejorar la rentabilidad</span></label><label class="opt"><input type="checkbox" name="intereses" value="Conocer todas las funcionalidades"><span>Conocer todas las funcionalidades</span></label></div>
+              </fieldset>
+
+              <!-- Trampa para bots: los humanos no ven este campo -->
+              <div class="hp" aria-hidden="true"><label>No completar <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+              <button type="submit" class="cta form-btn">¡QUIERO CONOCER COMPRA IDEAL!</button>
+              <p class="form-status" role="alert" aria-live="assertive"></p>
+              <p class="form-legal">Usamos tus datos solo para contactarte y contarte sobre Compra Ideal. No los vendemos ni los compartimos. <a href="privacidad.html">Política de privacidad</a>.</p>
+            </form>
+
+            <div class="form-ok" hidden tabindex="-1">
+              <div class="ok-ico"><i class="fa fa-check"></i></div>
+              <h3>¡Gracias por tu interés!</h3>
+              <p>Pronto nos comunicaremos con vos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <footer class="ci-footer">
     <div class="container d-flex flex-wrap justify-content-between align-items-center" style="gap:12px">
       <span class="brand"><i class="fa i i-cart"></i> Compra Ideal</span>
-      <span>© 2026 Compra Ideal · Fotos: <a href="https://unsplash.com" rel="nofollow noopener" target="_blank">Unsplash</a> · Diseño base: <a href="https://templatemo.com" rel="nofollow noopener" target="_blank">TemplateMo</a></span>
+      <span>© 2026 Compra Ideal · <a href="privacidad.html">Política de privacidad</a> · Fotos: <a href="https://unsplash.com" rel="nofollow noopener" target="_blank">Unsplash</a> · Diseño base: <a href="https://templatemo.com" rel="nofollow noopener" target="_blank">TemplateMo</a></span>
     </div>
   </footer>
 
   <script src="template/js/jquery.min.js"></script>
   <script src="template/js/bootstrap.min.js"></script>
   <script src="template/js/aos.js"></script>
+  <script src="template/js/rellax.min.js"></script>
+  <script src="js/contacto.js"></script>
   <script>
     // Menú: cerrar en mobile al elegir una opción; animaciones como en el template.
     $('.nav-link').on('click', function () { $('.navbar-collapse').collapse('hide'); });
     AOS.init({ disable: 'mobile', duration: 800, once: true });
+    // Parallax del hero: solo si el usuario no pidió reducir el movimiento.
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) new Rellax('.rellax');
   </script>
 </body>
 </html>
